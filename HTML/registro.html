@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de Usuario | EcoMarket</title>
+<link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"> EcoMarket</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+    
+        <li><a href="login.html">Login</a></li>
+        
+        
+
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1> Registro de Usuario</h1>
+
+    <form id="registroForm" class="form">
+      <label>Nombre completo:</label>
+      <input type="text" id="nombreRegistro" required />
+
+      <label>Correo electrónico:</label>
+      <input type="email" id="correoRegistro" required />
+
+      <label>Contraseña:</label>
+      <input type="password" id="passwordRegistro" required />
+
+      <label>Rol:</label>
+      <select id="rolRegistro" required>
+        <option value="Usuario Final">Usuario Final</option>
+      
+      </select>
+
+      <button type="submit" class="btn-primary">Registrar</button>
+    </form>
+
+    <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+  </main>
+
+  
+
+ <script src="../JS/main.js"></script>
+</body>
+</html>

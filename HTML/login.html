@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio de Sesión | EcoMarket</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"> EcoMarket</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        
+
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1> Iniciar Sesión</h1>
+
+    <form id="loginForm" class="form">
+      <label>Correo electrónico:</label>
+      <input type="email" id="loginCorreo" required placeholder="usuario@correo.com" />
+
+      <label>Contraseña:</label>
+      <input type="password" id="loginPassword" required placeholder="********" />
+
+      <button type="submit" class="btn-primary">Ingresar</button>
+    </form>
+
+    <p>¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+  </main>
+
+  
+<script src="../JS/main.js"></script>
+</body>
+</html>

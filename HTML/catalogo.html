@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Productos | EcoMarket</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"> EcoMarket</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        
+             <li><a href="catalogo.html" class="active">Catálogo</a></li>
+         <li><a href="login.html" class="active">Login</a></li>
+ 
+        
+
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1> Catálogo de Productos</h1>
+
+    <!-- FILTROS -->
+    <div class="filtros">
+      <input type="text" id="buscarTexto" placeholder="Buscar por nombre o descripción..." />
+
+      <select id="filtroCategoria">
+        <option value="">Todas las categorías</option>
+      </select>
+
+      <select id="filtroEtiqueta">
+        <option value="">Todas las etiquetas</option>
+        <option value="orgánico">Orgánico</option>
+        <option value="biodegradable">Biodegradable</option>
+        <option value="vegano">Vegano</option>
+        
+      </select>
+    </div>
+
+    <!-- CATÁLOGO DE PRODUCTOS -->
+    <section id="catalogo" class="catalogo"></section>
+  </main>
+
+ 
+
+ <script src="../JS/main.js"></script>
+</body>
+</html>

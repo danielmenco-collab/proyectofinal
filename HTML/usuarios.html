@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Usuarios | EcoMarket</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"> EcoMarket</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="categorias.html">Categorías</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      
+      <li><a href="reportes.html">Reportes</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="main-content">
+  <h1> Gestión de Usuarios</h1>
+
+  <!-- FORMULARIO -->
+  <form id="usuarioForm" class="form">
+    <input type="hidden" id="usuarioId">
+
+    <label>Nombre completo:</label>
+    <input type="text" id="nombreUsuario" required>
+
+    <label>Correo electrónico:</label>
+    <input type="email" id="correoUsuario" required>
+
+    <label>Contraseña:</label>
+    <input type="password" id="passwordUsuario" required>
+
+    <label>Rol:</label>
+    <select id="rolUsuario" required>
+      <option value="Administrador">Administrador</option>
+      <option value="Vendedor">Vendedor</option>
+      <option value="Usuario Final">Usuario Final</option>
+    </select>
+
+    <button type="submit" class="btn-primary">Guardar Usuario</button>
+  </form>
+
+  <!-- TABLA -->
+  <h2>Usuarios Registrados</h2>
+
+  <table class="tabla">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Rol</th>
+        <th>Fecha</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tablaUsuarios"></tbody>
+  </table>
+
+</main>
+
+<script src="../JS/main.js"></script>
+</body>
+</html>

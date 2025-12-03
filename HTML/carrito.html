@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito de Compras | EcoMarket</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"> EcoMarket</div>
+    <nav>
+      <ul class="nav-links">
+        
+      
+        <li><a href="catalogo.html">Catálogo</a></li>
+       
+        
+   
+
+       
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1> Carrito de Compras</h1>
+
+    <!-- SELECCIONAR PRODUCTO -->
+    <form id="carritoForm" class="form">
+      <label>Producto:</label>
+      <select id="productoCarrito" required></select>
+
+      <label>Cantidad:</label>
+      <input type="number" id="cantidadCarrito" min="1" required value="1" />
+
+      <button type="submit" class="btn-primary">Agregar al Carrito</button>
+    </form>
+
+    <h2>Productos en el Carrito</h2>
+    <table class="tabla">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio Unitario</th>
+          <th>Subtotal</th>
+           <th>Fecha</th> 
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaCarrito"></tbody>
+    </table>
+
+    <div class="resumen">
+      <h3 id="totalCarrito">Total: $0.00</h3>
+      <button class="btn-delete" id="vaciarCarrito">Vaciar Carrito</button>
+      <button class="btn-primary" id="confirmarCompra">Confirmar Compra</button>
+      <button id="cancelarCompra" class="btn-secondary">Cancelar Compra</button>
+
+    </div>
+  </main>
+
+ 
+
+ <script src="../JS/main.js"></script>
+</body>
+</html>

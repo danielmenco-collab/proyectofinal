@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reportes de Ganancias | EcoMarket</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"> EcoMarket</div>
+    <nav>
+      <ul class="nav-links">
+       
+        <li><a href="categorias.html">Categorías</a></li>
+        <li><a href="productos.html">Productos</a></li>
+       
+    
+        
+
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1> Consultas de Ganancias</h1>
+
+    <!-- FILTROS -->
+    <div class="filtros">
+      <select id="tipoReporte">
+        <option value="mensual">Ganancias por Mes</option>
+        <option value="producto">Ganancias por Producto</option>
+      </select>
+
+      <input type="number" id="anioReporte" placeholder="Año (ej: 2025)" min="2020" />
+      <select id="productoReporte" style="display:none;"></select>
+
+      <button class="btn-primary" id="btnGenerarReporte">Generar Reporte</button>
+    </div>
+
+    <!-- RESULTADOS -->
+    <div id="tablaContainer"></div>
+    <canvas id="grafico" width="400" height="180"></canvas>
+  </main>
+
+
+
+ <script src="../JS/main.js"></script>
+</body>
+</html>

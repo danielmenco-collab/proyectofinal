@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Categorías | EcoMarket</title>
+ <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"> EcoMarket</div>
+    <nav>
+      <ul class="nav-links">
+     
+        <li><a href="categorias.html" class="active">Categorías</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        
+     
+
+        
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1>Gestión de Categorías</h1>
+
+    <form id="categoriaForm" class="form">
+      <input type="hidden" id="categoriaId">
+      <label for="nombreCategoria">Nombre de la categoría:</label>
+      <input type="text" id="nombreCategoria" required placeholder="Ej: Biodegradables">
+
+      <button type="submit" class="btn-primary">Guardar</button>
+    </form>
+
+    <h2>Listado de Categorías</h2>
+    <table class="tabla">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaCategorias">
+        <!-- Filas generadas dinámicamente -->
+      </tbody>
+    </table>
+  </main>
+
+  
+
+ <script src="../JS/main.js"></script>
+</body>
+</html>
